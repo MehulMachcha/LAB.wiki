@@ -14,7 +14,7 @@ Creating an end to end system to get data from different type of sensor and send
 
 # **Approaches/Method**
 ***
-For this Lab harshil and I teamed-up. We used all the sensors covered in previous ICP's and connected them to arduino board and pushed all the sensor data to arduino and node-red and then tweeting the results.
+For this Lab harshil and I teamed-up. We used all the sensors covered in previous ICP's and connected them to arduino board and pushed all the sensor data to arduino and node-red and then tweeting the results. This Harshil's wiki [link](https://github.com/Harshilpatel134/IOT/wiki/LAB-2).
 
 # **Workflow**
 ***
