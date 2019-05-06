@@ -25,7 +25,7 @@ For this Lab harshil, Yong and I teamed-up. We used temperature sensor covered i
 
 # **Video**
 ***
-[Video](https://www.youtube.com/watch?v=k3h3RazVYIA&feature=youtu.be)
+[Video](https://www.youtube.com/watch?v=crlGbYfrcuY)
 
 
 # **Conclusion**
