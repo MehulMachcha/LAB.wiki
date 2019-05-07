@@ -22,6 +22,7 @@ For this Lab harshil, Yong and I teamed-up. We used temperature sensor covered i
 
 # **Circuit Diagram**
 ***
+[Link to the Images](https://drive.google.com/open?id=167Ub9nLqVfdyaq6F_Y4YodBOTXVcvLFS)
 
 # **Video**
 ***
